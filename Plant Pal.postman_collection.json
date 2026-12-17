@@ -1,0 +1,1283 @@
+{
+	"info": {
+		"_postman_id": "ee9bbae6-d329-44d8-be38-5fd8091edb90",
+		"name": "Plant Pal",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "43495295"
+	},
+	"item": [
+		{
+			"name": "signup",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Beast\",\n    \"email\": \"nandfakis2xhxorndep21c2@gmail.com\",\n    \"password\" : \"Password@123\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{authurl}}/signup",
+					"host": [
+						"{{authurl}}"
+					],
+					"path": [
+						"signup"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "signup",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Beast\",\n    \"email\": \"nandfakis2xhxorndep21c2@gmail.com\",\n    \"password\" : \"Password@123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{authurl}}/signup",
+							"host": [
+								"{{authurl}}"
+							],
+							"path": [
+								"signup"
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Cache-Control",
+							"value": "public, max-age=0, must-revalidate"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 30 Aug 2025 19:43:04 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Vercel"
+						},
+						{
+							"key": "Strict-Transport-Security",
+							"value": "max-age=63072000; includeSubDomains; preload"
+						},
+						{
+							"key": "Vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "X-Matched-Path",
+							"value": "/auth/v1/signup"
+						},
+						{
+							"key": "X-Vercel-Cache",
+							"value": "MISS"
+						},
+						{
+							"key": "X-Vercel-Id",
+							"value": "bom1::iad1::zwlpm-1756582983525-d2e6b99c1510"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"access_token\": \"eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiNjhiMzU0NDgwZDk1MmUwODNjN2VlNmRhIiwibmFtZSI6IkJlYXN0IiwiZW1haWwiOiJuYW5kZmFraXMyeGh4b3JuZGVwMjFjMkBnbWFpbC5jb20iLCJpYXQiOjE3NTY1ODI5ODR9.uKOm2HgnNjzFqbLYX0mXqLflpWBa1z1Hp0in8ykN-ZE\",\n    \"message\": \"User created successfully\"\n}"
+				}
+			]
+		},
+		{
+			"name": "signin",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"nandakieshorepe2212@1gmail.com\",\n    \"password\" : \"Password@123\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{authurl}}/signin",
+					"host": [
+						"{{authurl}}"
+					],
+					"path": [
+						"signin"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "signin",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\": \"nandfakis2xhxorndep21c2@gmail.com\",\n    \"password\" : \"Password@123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{authurl}}/signin",
+							"host": [
+								"{{authurl}}"
+							],
+							"path": [
+								"signin"
+							]
+						}
+					},
+					"status": "Created",
+					"code": 201,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "Cache-Control",
+							"value": "public, max-age=0, must-revalidate"
+						},
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 30 Aug 2025 19:44:41 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Vercel"
+						},
+						{
+							"key": "Strict-Transport-Security",
+							"value": "max-age=63072000; includeSubDomains; preload"
+						},
+						{
+							"key": "Vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "X-Matched-Path",
+							"value": "/auth/v1/signin"
+						},
+						{
+							"key": "X-Vercel-Cache",
+							"value": "MISS"
+						},
+						{
+							"key": "X-Vercel-Id",
+							"value": "bom1::iad1::8jr9l-1756583080842-a5780119ff49"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"access_token\": \"eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiNjhiMzU0NDgwZDk1MmUwODNjN2VlNmRhIiwibmFtZSI6IkJlYXN0IiwiZW1haWwiOiJuYW5kZmFraXMyeGh4b3JuZGVwMjFjMkBnbWFpbC5jb20iLCJpYXQiOjE3NTY1ODMwODF9.ctyN1YgikekeEz4rdGfF23JCyFs9Xg5cpSODaGmm5a4\",\n    \"message\": \"User created successfully\"\n}"
+				}
+			]
+		},
+		{
+			"name": "log-soil",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"soil_moisture\": 12,\n    \"plant_id\": \"68b355510ea7a4260bca77c0\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/log-soil",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"log-soil"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "log-soil",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"soil_moisture\": 12,\n    \"plant_id\": \"68b355510ea7a4260bca77c0\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/log-soil",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"log-soil"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 30 Aug 2025 19:47:43 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Successfully saved the data\"\n}"
+				}
+			]
+		},
+		{
+			"name": "log-soil",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"skip\": 12,\n    \"limit\": 10\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/log-soil?skip=0&limit=10&plant_id=68b355510ea7a4260bca77c0",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"log-soil"
+					],
+					"query": [
+						{
+							"key": "skip",
+							"value": "0"
+						},
+						{
+							"key": "limit",
+							"value": "10"
+						},
+						{
+							"key": "plant_id",
+							"value": "68b355510ea7a4260bca77c0"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "log-water",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"water\": 12,\n    \"plant_id\" : \"68b355510ea7a4260bca77c0\",\n    \"wateredAt\": \"2025-08-29T02:30:00.000Z\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/log-water",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"log-water"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "log-water",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"water\": 12,\n    \"plant_id\" : \"68b355510ea7a4260bca77c0\",\n    \"wateredAt\": \"2025-08-29T02:30:00.000Z\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/log-water",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"log-water"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 30 Aug 2025 19:48:49 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Successfully saved the data\"\n}"
+				}
+			]
+		},
+		{
+			"name": "log-water",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"skip\": 12,\n    \"limit\": 10\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/log-water?skip=0&limit=10&plant_id=68b355510ea7a4260bca77c0",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"log-water"
+					],
+					"query": [
+						{
+							"key": "skip",
+							"value": "0"
+						},
+						{
+							"key": "limit",
+							"value": "10"
+						},
+						{
+							"key": "plant_id",
+							"value": "68b355510ea7a4260bca77c0"
+						}
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "log-water",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"skip\": 12,\n    \"limit\": 10\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/log-water?skip=0&limit=10&plant_id=68b355510ea7a4260bca77c0",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"log-water"
+							],
+							"query": [
+								{
+									"key": "skip",
+									"value": "0"
+								},
+								{
+									"key": "limit",
+									"value": "10"
+								},
+								{
+									"key": "plant_id",
+									"value": "68b355510ea7a4260bca77c0"
+								}
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 30 Aug 2025 19:49:12 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"logs\": [\n        {\n            \"_id\": \"68b355a10ea7a4260bca77c3\",\n            \"plant_id\": \"68b355510ea7a4260bca77c0\",\n            \"user_id\": \"68b354480d952e083c7ee6da\",\n            \"water\": 12,\n            \"wateredAt\": \"2025-08-29T02:30:00.000Z\",\n            \"loggedAt\": \"2025-08-30T19:48:49.169Z\"\n        }\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "profile",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\": \"Mr Beast\",\n    \"email\":\"nandakishorep212@gmail.com\",\n    \"water\": 12,\n    \"wateredAt\": \"2025-08-29T02:30:00.000Z\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/profile",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"profile"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "profile",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\": \"Mr Beast\",\n    \"email\":\"nandakishorep212@gmail.com\",\n    \"water\": 12,\n    \"wateredAt\": \"2025-08-29T02:30:00.000Z\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/profile",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"profile"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 30 Aug 2025 19:49:35 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Successfully saved the settings\"\n}"
+				}
+			]
+		},
+		{
+			"name": "profile",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/profile",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"profile"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "profile",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/profile",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"profile"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "",
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Sat, 30 Aug 2025 19:49:45 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"profile\": {\n        \"name\": \"Mr Beast\",\n        \"email\": \"nandakishorep212@gmail.com\",\n        \"createdAt\": \"2025-08-30T19:43:04.149Z\"\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "plant",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\":\"Hibiscus\",\n    \"nickname\": \"Hibi\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/plant",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"plant"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "profile Copy",
+					"originalRequest": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"Hibiscus\",\n    \"nickname\": \"Hibi\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/plant",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"plant"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 29 Aug 2025 18:52:36 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"plant_id\": \"68b1f6f46f8212cc895154e2\",\n    \"message\": \"Successfully added a new plant\"\n}"
+				}
+			]
+		},
+		{
+			"name": "plant",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\":\"Hibiscus\",\n    \"nickname\": \"Hibi\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/plant",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"plant"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "plant Copy",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"Hibiscus\",\n    \"nickname\": \"Hibi\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/plant",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"plant"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 29 Aug 2025 18:55:40 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"plants\": [\n        {\n            \"_id\": \"68b1f6f46f8212cc895154e2\",\n            \"user_id\": \"68b1f67f6f8212cc895154e1\",\n            \"name\": \"Hibiscus\",\n            \"nickname\": \"Hibi\",\n            \"status\": \"active\",\n            \"createdAt\": \"2025-08-29T18:52:36.388Z\"\n        }\n    ]\n}"
+				},
+				{
+					"name": "plant Copy",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"Hibiscus\",\n    \"nickname\": \"Hibi\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/plant",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"plant"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 29 Aug 2025 18:57:05 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"plants\": [\n        {\n            \"_id\": \"68b1f6f46f8212cc895154e2\",\n            \"user_id\": \"68b1f67f6f8212cc895154e1\",\n            \"name\": \"Hibiscuss\",\n            \"nickname\": \"Hibi\",\n            \"status\": \"active\",\n            \"createdAt\": \"2025-08-29T18:52:36.388Z\",\n            \"waterDuration\": null,\n            \"waterInterval\": null\n        }\n    ]\n}"
+				}
+			]
+		},
+		{
+			"name": "plant",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\":\"Hibiscuss\",\n    \"nickname\": \"Hibi\",\n    \"plant_id\": \"68b1f6f46f8212cc895154e2\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/plant",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"plant"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "plant Copy",
+					"originalRequest": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"Hibiscuss\",\n    \"nickname\": \"Hibi\",\n    \"plant_id\": \"68b1f6f46f8212cc895154e2\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/plant",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"plant"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 29 Aug 2025 18:56:50 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Successfully saved the data\"\n}"
+				}
+			]
+		},
+		{
+			"name": "plant",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"plant_id\":\"68b1f6f46f8212cc895154e2\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/plant",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"plant"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "plant",
+					"originalRequest": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"plant_id\":\"68b1f6f46f8212cc895154e2\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/plant",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"plant"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 29 Aug 2025 18:57:55 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Successfully saved the data\"\n}"
+				}
+			]
+		},
+		{
+			"name": "leaderboard",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"name\":\"Hibiscus\",\n    \"nickname\": \"Hibi\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{url}}/leaderboard",
+					"host": [
+						"{{url}}"
+					],
+					"path": [
+						"leaderboard"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "plant Copy",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"Hibiscus\",\n    \"nickname\": \"Hibi\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/plant",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"plant"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 29 Aug 2025 18:55:40 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"plants\": [\n        {\n            \"_id\": \"68b1f6f46f8212cc895154e2\",\n            \"user_id\": \"68b1f67f6f8212cc895154e1\",\n            \"name\": \"Hibiscus\",\n            \"nickname\": \"Hibi\",\n            \"status\": \"active\",\n            \"createdAt\": \"2025-08-29T18:52:36.388Z\"\n        }\n    ]\n}"
+				},
+				{
+					"name": "plant Copy",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"Hibiscus\",\n    \"nickname\": \"Hibi\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{url}}/plant",
+							"host": [
+								"{{url}}"
+							],
+							"path": [
+								"plant"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "vary",
+							"value": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch"
+						},
+						{
+							"key": "content-type",
+							"value": "application/json"
+						},
+						{
+							"key": "Date",
+							"value": "Fri, 29 Aug 2025 18:57:05 GMT"
+						},
+						{
+							"key": "Connection",
+							"value": "keep-alive"
+						},
+						{
+							"key": "Keep-Alive",
+							"value": "timeout=5"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"plants\": [\n        {\n            \"_id\": \"68b1f6f46f8212cc895154e2\",\n            \"user_id\": \"68b1f67f6f8212cc895154e1\",\n            \"name\": \"Hibiscuss\",\n            \"nickname\": \"Hibi\",\n            \"status\": \"active\",\n            \"createdAt\": \"2025-08-29T18:52:36.388Z\",\n            \"waterDuration\": null,\n            \"waterInterval\": null\n        }\n    ]\n}"
+				}
+			]
+		}
+	],
+	"auth": {
+		"type": "bearer",
+		"bearer": [
+			{
+				"key": "token",
+				"value": "{{access_token}}",
+				"type": "string"
+			}
+		]
+	},
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "localhost",
+			"value": "http://127.0.0.1/api/v1"
+		},
+		{
+			"key": "url",
+			"value": "http://127.0.0.1/api/v1"
+		},
+		{
+			"key": "authurl",
+			"value": "http://127.0.0.1/auth/v1"
+		},
+		{
+			"key": "access_token",
+			"value": "eyJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjoiNjhiMGI1MDgwODQxNGU5NGFkYjQxMDkxIiwibmFtZSI6IkJlYXN0IiwiZW1haWwiOiJuYW5kYWtpZXNob3JlcGUyMjEyQDFnbWFpbC5jb20iLCJpYXQiOjE3NTY0MTIzOTl9._as2YdwQE89i4hcS5dGCD32LbutVPNJmhg6BTBVhyiI"
+		}
+	]
+}
